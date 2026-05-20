@@ -1,0 +1,25 @@
+{
+    "domain": "sunenergyxt",
+    "name": "SunEnergyXT 500 HA Plug",
+    "codeowners": [
+        "@yanqr213"
+    ],
+    "config_flow": true,
+    "dependencies": [],
+    "documentation": "https://github.com/yanqr213/500-HAplug",
+    "integration_type": "device",
+    "iot_class": "local_polling",
+    "issue_tracker": "https://github.com/yanqr213/500-HAplug/issues",
+    "loggers": [
+        "custom_components.sunenergyxt"
+    ],
+    "requirements": [
+        "aiohttp"
+    ],
+    "version": "0.0.1",
+    "zeroconf": [
+        {
+            "type": "_http._tcp.local."
+        }
+    ]
+}
