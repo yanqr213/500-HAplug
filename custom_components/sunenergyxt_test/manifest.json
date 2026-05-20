@@ -1,6 +1,6 @@
 {
-    "domain": "sunenergyxt",
-    "name": "SunEnergyXT 500 HA Plug",
+    "domain": "sunenergyxt_test",
+    "name": "SunEnergyXT 500 HA Plug Test",
     "codeowners": [
         "@yanqr213"
     ],
@@ -11,7 +11,7 @@
     "iot_class": "local_polling",
     "issue_tracker": "https://github.com/yanqr213/500-HAplug/issues",
     "loggers": [
-        "custom_components.sunenergyxt"
+        "custom_components.sunenergyxt_test"
     ],
     "requirements": [
         "aiohttp"
