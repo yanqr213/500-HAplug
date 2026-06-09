@@ -1,4 +1,4 @@
-# SunEnergyXT 500 HA Plug
+# SunEnergyXT 500 HA Plug Test
 
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
@@ -12,7 +12,7 @@
 
 ## Einführung
 
-SunEnergyXT 500 HA Plug ist eine benutzerdefinierte Integration für Home Assistant, mit der Sie SunEnergyXT 500-Serien-Wechselrichter überwachen und steuern können.
+SunEnergyXT 500 HA Plug Test ist eine benutzerdefinierte Integration für Home Assistant, mit der Sie SunEnergyXT 500-Serien-Wechselrichter überwachen und steuern können.
 
 ## Funktionen
 
@@ -30,7 +30,7 @@ SunEnergyXT 500 HA Plug ist eine benutzerdefinierte Integration für Home Assist
 3. Geben Sie die Repository-Adresse ein: https://github.com/yanqr213/500-HAplug
 4. Wählen Sie "Integration" als Kategorie
 5. Klicken Sie auf "Add"
-6. Suchen Sie nach "SunEnergyXT 500 HA Plug"
+6. Suchen Sie nach "SunEnergyXT 500 HA Plug Test"
 7. Klicken Sie auf "Herunterladen"
 8. Starten Sie Home Assistant neu
 
@@ -38,14 +38,14 @@ SunEnergyXT 500 HA Plug ist eine benutzerdefinierte Integration für Home Assist
 
 1. Laden Sie das neueste [Release-Paket](https://github.com/yanqr213/500-HAplug/releases) herunter
 2. Entpacken Sie es in das Verzeichnis `config/custom_components/`
-3. Stellen Sie sicher, dass die Verzeichnisstruktur `config/custom_components/sunenergyxt/` ist
+3. Stellen Sie sicher, dass die Verzeichnisstruktur `config/custom_components/sunenergyxt_test/` ist
 4. Starten Sie Home Assistant neu
 
 #### Beispiel der endgültigen Verzeichnisstruktur
 
 ```
 custom_components
-    ├── sunenergyxt
+    ├── sunenergyxt_test
         ├── __init__.py
         ├── button.py
         ├── config_flow.py
@@ -66,7 +66,7 @@ custom_components
 
 1. Gehen Sie in Home Assistant zu "Konfiguration" > "Geräte & Dienste"
 2. Klicken Sie auf "+ Integration hinzufügen"
-3. Suchen Sie nach "SunEnergyXT 500 HA Plug"
+3. Suchen Sie nach "SunEnergyXT 500 HA Plug Test"
 4. Folgen Sie den Anweisungen, um den Konfigurationsprozess abzuschließen
    - Geben Sie die IP-Adresse des Wechselrichters ein
    - Geben Sie die Seriennummer des Wechselrichters ein

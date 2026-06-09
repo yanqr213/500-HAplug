@@ -1,5 +1,5 @@
 {
-    "name": "SunEnergyXT 500 HA Plug",
-    "homeassistant": "2025.2.4",
-    "hacs": "2.0.5"
+    "name": "SunEnergyXT 500 HA Plug Test",
+    "homeassistant": "2024.6.0",
+    "hacs": "2.0.0"
 }

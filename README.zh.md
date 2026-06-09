@@ -1,4 +1,4 @@
-# SunEnergyXT 500 HA Plug
+# SunEnergyXT 500 HA Plug Test
 
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
@@ -12,7 +12,7 @@
 
 ## 介绍
 
-SunEnergyXT 500 HA Plug 是一个 Home Assistant 的自定义集成，用于监控和控制 SunEnergyXT 500 系列逆变器。
+SunEnergyXT 500 HA Plug Test 是一个 Home Assistant 的自定义集成，用于监控和控制 SunEnergyXT 500 系列逆变器。
 
 ## 功能
 
@@ -30,7 +30,7 @@ SunEnergyXT 500 HA Plug 是一个 Home Assistant 的自定义集成，用于监�
 3. 输入仓库地址：https://github.com/yanqr213/500-HAplug
 4. 选择 "Integration" 作为类别
 5. 点击 "Add"
-6. 搜索 "SunEnergyXT 500 HA Plug"
+6. 搜索 "SunEnergyXT 500 HA Plug Test"
 7. 点击 "下载"（Download）
 8. 重启 Home Assistant
 
@@ -38,14 +38,14 @@ SunEnergyXT 500 HA Plug 是一个 Home Assistant 的自定义集成，用于监�
 
 1. 下载最新版本的 [发布包](https://github.com/yanqr213/500-HAplug/releases)
 2. 解压到 `config/custom_components/` 目录下
-3. 确保目录结构为 `config/custom_components/sunenergyxt/`
+3. 确保目录结构为 `config/custom_components/sunenergyxt_test/`
 4. 重启 Home Assistant
 
 #### 最终目录结构示例
 
 ```
 custom_components
-    ├── sunenergyxt
+    ├── sunenergyxt_test
         ├── __init__.py
         ├── button.py
         ├── config_flow.py
@@ -66,7 +66,7 @@ custom_components
 
 1. 在 Home Assistant 中，进入 "配置"（Configuration）> "设备与服务"（Devices & Services）
 2. 点击 "+ 添加集成"（+ Add Integration）
-3. 搜索 "SunEnergyXT 500 HA Plug"
+3. 搜索 "SunEnergyXT 500 HA Plug Test"
 4. 按照提示完成配置流程
    - 输入逆变器的 IP 地址
    - 输入逆变器的序列号

@@ -1,4 +1,4 @@
-# SunEnergyXT 500 HA Plug
+# SunEnergyXT 500 HA Plug Test
 
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
@@ -12,7 +12,7 @@
 
 ## Introduction
 
-SunEnergyXT 500 HA Plug is a custom integration for Home Assistant that allows you to monitor and control SunEnergyXT 500 series inverters.
+SunEnergyXT 500 HA Plug Test is a custom integration for Home Assistant that allows you to monitor and control SunEnergyXT 500 series inverters.
 
 ## Features
 
@@ -30,7 +30,7 @@ SunEnergyXT 500 HA Plug is a custom integration for Home Assistant that allows y
 3. Enter the repository address: https://github.com/yanqr213/500-HAplug
 4. Select "Integration" as the category
 5. Click "Add"
-6. Search for "SunEnergyXT 500 HA Plug"
+6. Search for "SunEnergyXT 500 HA Plug Test"
 7. Click "Download"
 8. Restart Home Assistant
 
@@ -38,14 +38,14 @@ SunEnergyXT 500 HA Plug is a custom integration for Home Assistant that allows y
 
 1. Download the latest [release package](https://github.com/yanqr213/500-HAplug/releases)
 2. Extract to `config/custom_components/` directory
-3. Ensure the directory structure is `config/custom_components/sunenergyxt/`
+3. Ensure the directory structure is `config/custom_components/sunenergyxt_test/`
 4. Restart Home Assistant
 
 #### Final Directory Structure Example
 
 ```
 custom_components
-    ├── sunenergyxt
+    ├── sunenergyxt_test
         ├── __init__.py
         ├── button.py
         ├── config_flow.py
@@ -66,7 +66,7 @@ custom_components
 
 1. In Home Assistant, go to "Configuration" > "Devices & Services"
 2. Click "+ Add Integration"
-3. Search for "SunEnergyXT 500 HA Plug"
+3. Search for "SunEnergyXT 500 HA Plug Test"
 4. Follow the prompts to complete the configuration process
    - Enter the IP address of the inverter
    - Enter the serial number of the inverter

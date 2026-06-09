@@ -9,6 +9,6 @@ Constants:
 - HOST_SUFFIX: Suffix for SunEnergyXT device hostnames
 """
 
-DOMAIN = "sunenergyxt"
+DOMAIN = "sunenergyxt_test"
 HOST_PREFIX = "SunEnergyXT_AIO_"
 HOST_SUFFIX = ".local"
